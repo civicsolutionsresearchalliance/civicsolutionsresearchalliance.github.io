@@ -1,0 +1,14 @@
+title: Civic Solutions Research Alliance
+description: An independent alliance partnering with resident associations to deliver data-driven civic consultation.
+url: "https://csra.uk"
+baseurl: ""
+
+email: contact@csra.uk
+
+# Build
+markdown: kramdown
+permalink: pretty
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
